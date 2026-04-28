@@ -63,7 +63,12 @@ Works like looking up a word in a dictionary. Checks the middle element, then di
 
 ## D. Screenshots
 
-*(Add your screenshots here after running the program)*
+<img width="1363" height="877" alt="Screenshot 2026-04-28 231625" src="https://github.com/user-attachments/assets/9945a8c7-bc02-4776-a7db-b3641564b058" />
+<img width="1422" height="509" alt="Screenshot 2026-04-28 231706" src="https://github.com/user-attachments/assets/7ef0ce7c-d6bd-4262-bb30-b280442aa916" />
+<img width="1326" height="844" alt="image" src="https://github.com/user-attachments/assets/6e3144c7-ace2-4dec-83f0-fe616170178a" />
+<img width="1589" height="916" alt="image" src="https://github.com/user-attachments/assets/0ba002fb-3cbd-4ef4-9888-dc9e8591be19" />
+
+
 
 ---
 
